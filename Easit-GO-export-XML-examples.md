@@ -1,4 +1,9 @@
-# 
+# Context
+In the example below we have specified the itemIdentifier directly on the request.<br>
+The event handler that uses the function Export item had the following settiings:<br>
+* URL = http://localhost:9080/testfromeasit
+* Identifier = null
+* Configuration = To PSHttpServer
 
 ## Test request details:
 * subject = Textbox
@@ -8,10 +13,6 @@
 * status = Combobox
 * identifier = Combobox
 * category = MultiLevelCombobox
-
-## Export function example
-
-
 
 ## Example 1:
 Level for data source = Lowest (Selected value)
