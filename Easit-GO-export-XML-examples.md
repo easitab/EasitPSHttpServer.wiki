@@ -1,6 +1,6 @@
 # Context
 In the example below we have specified the itemIdentifier directly on the request.<br>
-The event handler that uses the function Export item had the following settiings:<br>
+The event handler that uses the function Export item had the following settings:<br>
 * URL = http://localhost:9080/testfromeasit
 * Identifier = null
 * Configuration = To PSHttpServer
