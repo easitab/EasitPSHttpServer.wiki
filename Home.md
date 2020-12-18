@@ -4,12 +4,15 @@
 2. [Routing](#Routing)
 3. [Identifier lookup](#Identifier-lookup)
 4. [Logging](#Logging)
+5. [EventHandlerExample](#EventHandlerExample)
 
 ## Parameters when running script
 * BindingUrl = 'http://localhost'
 * Port = '9080'
 * Basedir = 'resources'
 * ErrorHandling = 'SilentlyContinue'
+
+[More info and details](https://github.com/easitab/EasitPSHttpServer/wiki/ServerSettings)
 
 ## Routing
 
@@ -87,3 +90,8 @@ Default logging is done at INFO-level to PShttpServer.log in the same folder as 
 * Level = 'INFO'
 * writeToHost
 * ErrorHandling = 'SilentlyContinue'
+
+[More info and details](https://github.com/easitab/EasitPSHttpServer/wiki/LoggerSettings)
+
+## EventHandlerExample
+[Information and details](https://github.com/easitab/EasitPSHttpServer/wiki/EventHandlerExample)
