@@ -1,14 +1,14 @@
 # Logger settings
 
-## logname
+## LogName
 
 Default value: PShttpServer
 
 ### Description
 
-Name for logfile. If logname is PShttpServer logfile will be named PShttpServer_todaysdatewithdashes.log
+Name for logfile. If logname is PShttpServer logfile will be named PShttpServer_todaysdate.log
 
-## logFolderName
+## LogDirectory
 
 ### Default value
 
@@ -18,15 +18,7 @@ logs
 
 Folder to put logfiles in, relative to where start-httpserver.ps1 is located
 
-## logRoot
-
-Default value: empty / blank
-
-### Description
-
-Used if you want a custom location of logs, for example D:\logs. Otherwise leave epmty-->
-
-## Level
+## LogLevelSwitch
 
 Default value: INFO
 
@@ -49,3 +41,11 @@ Default value: SilentlyContinue
 ### Description
 
 How to handle errors, more info at https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-5.1#erroractionpreference
+
+## RotationInterval
+
+Default value: 30
+
+### Description
+
+Tells the server for how many days its logs should be saved. When a logfiles CreationTime is less than *RotationInterval* it will be removed.
